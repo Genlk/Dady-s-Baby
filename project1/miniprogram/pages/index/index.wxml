@@ -1,0 +1,4 @@
+<view class="page">
+  <text class="title">{{title}}</text>
+  <text class="desc">远程编辑，定时推送，低功耗墨水屏显示</text>
+</view>
