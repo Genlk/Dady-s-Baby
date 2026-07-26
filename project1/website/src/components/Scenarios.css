@@ -1,0 +1,43 @@
+.scenarios {
+  position: relative;
+  background:
+    radial-gradient(ellipse 60% 50% at 100% 0%, rgba(74, 111, 165, 0.1), transparent 55%),
+    linear-gradient(180deg, #e9eef3, #f3f6f9);
+}
+
+.scenarios-head {
+  margin-bottom: 2.75rem;
+}
+
+.scenarios-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem 2.5rem;
+}
+
+.scenario-item {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.scenario-item h3 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.scenario-item p {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+@media (max-width: 720px) {
+  .scenarios-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
