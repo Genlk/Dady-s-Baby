@@ -1,0 +1,32 @@
+.features-list {
+  margin-top: 2.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.feature-row {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  gap: 1rem;
+  padding: 1.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.feature-row > span {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--aqua);
+}
+
+.feature-row h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.feature-row p {
+  margin: 0;
+  max-width: 40rem;
+  color: var(--ink-soft);
+  line-height: 1.65;
+  font-weight: 300;
+}

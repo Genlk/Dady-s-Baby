@@ -1,0 +1,28 @@
+.page {
+  padding: 28rpx;
+}
+
+.summary {
+  font-size: 28rpx;
+  color: #3d5470;
+  margin-bottom: 16rpx;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28rpx 8rpx;
+  border-bottom: 1px solid rgba(15, 39, 68, 0.1);
+  font-size: 28rpx;
+}
+
+.undo {
+  color: #b42318;
+}
+
+.empty {
+  margin-top: 80rpx;
+  text-align: center;
+  color: #7a8ea3;
+}

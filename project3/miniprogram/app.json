@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/history/history"
+  ],
+  "window": {
+    "navigationBarTitleText": "咳记",
+    "navigationBarBackgroundColor": "#0F2744",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#EEF4F8"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

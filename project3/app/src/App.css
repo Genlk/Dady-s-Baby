@@ -1,0 +1,147 @@
+.app-shell {
+  width: min(480px, calc(100% - 1.5rem));
+  margin: 0 auto;
+  padding: 1.25rem 0 2.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.brand {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--aqua);
+  font-weight: 600;
+}
+
+.app-header h1 {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
+.text-btn {
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  padding: 0.35rem 0.2rem;
+}
+
+.text-btn:hover {
+  color: var(--danger);
+}
+
+.today-card {
+  padding: 1.4rem 1.2rem 1.25rem;
+  border-radius: 18px;
+  background: linear-gradient(160deg, #0f2744, #163f4a);
+  color: #eef4f8;
+  text-align: center;
+}
+
+.today-count {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 4rem;
+  line-height: 1;
+  font-weight: 400;
+}
+
+.today-meta {
+  margin: 0.55rem 0 1.2rem;
+  color: rgba(238, 244, 248, 0.7);
+  font-size: 0.9rem;
+  font-weight: 300;
+}
+
+.log-btn {
+  width: 100%;
+  min-height: 3.2rem;
+  border-radius: 12px;
+  background: var(--aqua-bright);
+  color: #0f2744;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.log-btn:active {
+  transform: scale(0.985);
+}
+
+.disclaimer {
+  margin: 0.85rem 0 0;
+  font-size: 0.75rem;
+  color: rgba(238, 244, 248, 0.5);
+}
+
+.panel {
+  padding: 1rem 1rem 0.85rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--line);
+}
+
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+
+.panel-head h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.panel-head span {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+.chart-wrap {
+  width: 100%;
+}
+
+.empty {
+  margin: 0.5rem 0 0.75rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.event-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.92rem;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.4rem;
+  transform: translateX(-50%);
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.88rem;
+  box-shadow: 0 12px 30px rgba(15, 39, 68, 0.25);
+}

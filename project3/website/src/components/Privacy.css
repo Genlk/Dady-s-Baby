@@ -1,0 +1,32 @@
+.privacy-grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.1rem;
+}
+
+.privacy-item {
+  padding: 1.35rem 1.25rem;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--line);
+}
+
+.privacy-item h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+}
+
+.privacy-item p {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  font-weight: 300;
+  font-size: 0.94rem;
+}
+
+@media (max-width: 720px) {
+  .privacy-grid {
+    grid-template-columns: 1fr;
+  }
+}
