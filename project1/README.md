@@ -9,6 +9,7 @@ project1/
 ├── README.md           # 本说明
 ├── docs/
 │   └── design.md       # 完整产品与技术方案
+├── website/            # 产品宣传落地页（配合 App / 小程序）
 ├── server/             # 云端服务（FastAPI）
 ├── firmware/           # ESP32-S3 设备固件
 └── miniprogram/        # 微信小程序（MVP 用户端）
@@ -39,3 +40,4 @@ project1/
 | 文档 | 说明 |
 |---|---|
 | [设计方案](./docs/design.md) | 功能、硬件、软件、续航、BOM、开发计划 |
+| [宣传网站](./website/) | 产品落地页（Vite + React），配合 App / 小程序 |
