@@ -1,0 +1,10 @@
+<view class="page">
+  <view class="summary">累计 {{total}} 次</view>
+  <block wx:if="{{list.length}}">
+    <view class="item" wx:for="{{list}}" wx:key="id">
+      <text>{{item.time}}</text>
+      <text class="undo" data-id="{{item.id}}" bindtap="onUndo">撤销</text>
+    </view>
+  </block>
+  <view wx:else class="empty">暂无记录</view>
+</view>

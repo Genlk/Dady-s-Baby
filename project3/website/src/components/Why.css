@@ -1,0 +1,26 @@
+.why {
+  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.5));
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 2rem;
+  align-items: end;
+}
+
+.why-note {
+  margin: 0;
+  padding: 1.25rem 1.2rem;
+  border-left: 3px solid var(--aqua);
+  color: var(--ink-soft);
+  line-height: 1.65;
+  font-weight: 300;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 800px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}

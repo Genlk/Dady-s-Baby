@@ -1,0 +1,92 @@
+.wave-scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: clamp(1rem, 5vw, 4rem);
+  padding-left: 40%;
+  pointer-events: none;
+}
+
+.wave-svg {
+  position: absolute;
+  right: -4%;
+  width: min(720px, 70vw);
+  opacity: 0.9;
+}
+
+.phone-mock {
+  position: relative;
+  z-index: 2;
+  width: min(230px, 58%);
+  border-radius: 28px;
+  padding: 12px;
+  background: linear-gradient(165deg, #1c3a58, #0f2744);
+  box-shadow: 0 28px 60px rgba(15, 39, 68, 0.28);
+}
+
+.phone-screen {
+  border-radius: 20px;
+  background: #f4f8fb;
+  color: var(--ink);
+  padding: 1.2rem 1rem 1.15rem;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.phone-label {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.phone-count {
+  font-family: var(--font-display);
+  font-size: 3.4rem;
+  font-weight: 400;
+  line-height: 1;
+  margin: 0.35rem 0 1rem;
+}
+
+.phone-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.35rem;
+  height: 88px;
+  margin-bottom: 1.2rem;
+}
+
+.phone-bars span {
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(180deg, var(--aqua-bright), var(--aqua));
+  opacity: 0.85;
+}
+
+.phone-cta {
+  margin-top: auto;
+  display: grid;
+  place-items: center;
+  min-height: 2.7rem;
+  border-radius: 10px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 550;
+}
+
+@media (max-width: 900px) {
+  .wave-scene {
+    position: absolute;
+    inset: auto 0 0;
+    height: 46%;
+    padding: 0 1rem;
+    justify-content: center;
+  }
+
+  .wave-svg {
+    display: none;
+  }
+}

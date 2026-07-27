@@ -1,0 +1,44 @@
+.cta {
+  padding-top: 1.5rem;
+}
+
+.cta-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 2.25rem;
+  border-radius: calc(var(--radius) + 4px);
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse 45% 80% at 100% 50%, rgba(61, 184, 197, 0.18), transparent 60%),
+    linear-gradient(120deg, #fff, #e7f2f4);
+}
+
+.cta-panel h2 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 3vw, 2.05rem);
+  font-weight: 400;
+}
+
+.cta-panel p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-weight: 300;
+}
+
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 800px) {
+  .cta-panel {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.6rem 1.3rem;
+  }
+}
